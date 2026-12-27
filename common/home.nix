@@ -26,6 +26,9 @@
   # Enable home manager
   programs.home-manager.enable = true;
 
+  # Back up existing files instead of failing activation
+  home.backupFileExtension = "backup";
+
   # User software modules
   appearance.enable = true;
   browsers.enable = true;

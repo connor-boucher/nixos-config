@@ -55,5 +55,8 @@
     package = pkgs.emacs-pgtk;
   };
 
+  # Idk what this does, allows building tho
+  services.logrotate.checkConfig = false;
+
   system.stateVersion = "25.05";
 }

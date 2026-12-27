@@ -9,7 +9,7 @@
 
   config = lib.mkIf config.networking.enable {
     networking = {
-      protonvpn.enable = lib.mkDefault true;
+      protonvpn.enable = lib.mkDefault false;
     };
   };
 }

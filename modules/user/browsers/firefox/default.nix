@@ -73,11 +73,5 @@
       };
     };
 
-    home.packages = [
-      (pkgs.writeShellScriptBin "firefox" ''
-        export HOME="~/.local/user"
-        exec "${config.programs.firefox.package}/bin/firefox" "$@"
-      '')
-    ];
   };
 }

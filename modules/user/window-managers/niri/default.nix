@@ -68,7 +68,7 @@
         };
 
         spawn-at-startup = [
-          { command = [ "noctalia-shell" ]; }
+          { command = [ "noctalia" ]; }
         ];
 
         binds =
@@ -90,20 +90,18 @@
             "Super+M".action.spawn = [ "tutanota-desktop" ];
             "Super+S".action.spawn = [ "spotify" ];
             "Super+R".action.spawn = [
-              "noctalia-shell"
-              "ipc"
-              "call"
+              "noctalia"
+              "msg"
+              "panel-toggle"
               "launcher"
-              "toggle"
             ];
 
             "Super+Shift+C".action = close-window;
             "Super+Shift+P".action.spawn = [
-              "noctalia-shell"
-              "ipc"
-              "call"
+              "noctalia"
+              "msg"
+              "panel-toggle"
               "sessionMenu"
-              "toggle"
             ];
 
             "Super+1".action = focus-workspace 1;
@@ -155,11 +153,10 @@
             "Shift+Print".action.screenshot-screen = { show-pointer = false; };
             "Super+Shift+E".action = quit;
             "XF86PowerOff".action.spawn = [
-              "noctalia-shell"
-              "ipc"
-              "call"
+              "noctalia"
+              "msg"
+              "panel-toggle"
               "sessionMenu"
-              "toggle"
             ];
 
             "XF86AudioPlay".action = sh "playerctl play-pause";

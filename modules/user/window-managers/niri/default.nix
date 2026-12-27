@@ -60,7 +60,12 @@
           default-column-width.proportion = 2.0 / 3.0;
         };
 
-        gestures.hot-corners.enable = false;
+        gestures.hot-corners = {
+          top-left = false;
+          top-right = false;
+          bottom-left = false;
+          bottom-right = false;
+        };
 
         spawn-at-startup = [
           { command = [ "noctalia-shell" ]; }
@@ -189,7 +194,7 @@
       inputs.noctalia.packages.${stdenv.hostPlatform.system}.default
     ];
 
-    programs.noctalia-shell = {
+    programs.noctalia = {
       enable = true;
 
       settings = {

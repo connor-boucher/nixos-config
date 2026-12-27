@@ -7,7 +7,7 @@
     # Important for making wallpapers work as stylix depends on hyprpaper
     services.hyprpaper.enable = true;
 
-    wayland.windowManager.river = {
+    wayland.windowManager.river-classic = {
       enable = true;
       settings = {
         border-width = 2;

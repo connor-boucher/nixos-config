@@ -1,7 +1,7 @@
 { config, inputs, lib, ... }:
 
 {
-  imports = [ inputs.nvf.homeManagerModules.nvf ];
+  imports = [ inputs.nvf.homeModules.nvf ];
 
   options.editors.nvf.enable = lib.mkEnableOption "enables nvf";
 

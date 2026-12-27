@@ -8,7 +8,10 @@
   config = lib.mkIf config.communication.discord.enable {
     programs.nixcord = {
       enable = true;
-      discord.vencord.enable = true;
+      discord.electron = {
+        enable = true;
+        clientMod = "vencord";
+      };
 
       config = {
         useQuickCss = true;
